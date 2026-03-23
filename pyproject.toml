@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trans-project-memory"
+version = "0.1.0"
+description = "Local personal trans-project memory system for markdown notes"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+semantic = ["sentence-transformers>=2.7.0"]
+
+[project.scripts]
+memory-cli = "memory_system.cli:main"
